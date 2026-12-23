@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = "insect-field-notes-pwa-20261223-v1";
+const CACHE = "insect-field-notes-pwa-20261223-v2-memory";
 const ASSETS = ["./", "./index.html", "./app.js", "./questions.json", "./pwa.js", "./manifest.webmanifest", "./icon-180.png", "./icon-192.png", "./icon-512.png"];
 self.addEventListener("install", event => {
   event.waitUntil((async () => {

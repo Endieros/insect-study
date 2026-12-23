@@ -61,6 +61,33 @@ button,.plain,.rail button{min-height:44px}
 @media(max-width:360px){.topbar{flex-wrap:wrap}.setup-row{flex-direction:column}.grade-grid{grid-template-columns:1fr}.collection{grid-template-columns:repeat(3,1fr)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 @media(hover:none){.option:not(:disabled):hover,.grade:hover{background:#fff;border-color:#ccd8ce}}
+
+/* Compact retrieval and step-by-step recall */
+.memory{margin:8px 0 0;line-height:1.55}
+.memory-summary{background:#fff;border:1px solid #d5e5ce;border-radius:12px;padding:12px 13px;margin:0 0 12px}
+.memory-label{display:block;font-size:13px;color:var(--muted);font-weight:700;margin-bottom:3px}
+.memory-summary strong{display:block;font-size:19px;color:var(--green);line-height:1.5;overflow-wrap:anywhere}
+.memory-toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:4px 0 8px;color:var(--ink);flex-wrap:wrap}
+.memory-toggle{border:1px solid #9ebca1;background:#fff;border-radius:10px;padding:7px 14px;color:var(--green);font-size:15px;font-weight:700;min-height:44px}
+.memory-points{display:grid;gap:6px}
+.memory-point{display:grid;grid-template-columns:minmax(80px,28%) minmax(0,1fr);gap:9px;width:100%;text-align:left;align-items:baseline;border:1px solid #d2dfd0;background:#fff;border-radius:10px;padding:9px 12px;min-height:48px;font-size:16px;line-height:1.5;overflow-wrap:anywhere}
+.memory-cue{color:var(--green);font-weight:800;min-width:0}
+.memory-text{color:var(--ink);min-width:0;white-space:normal;overflow-wrap:anywhere}
+.memory-hidden{font-size:15px;color:var(--muted);font-weight:500;letter-spacing:.02em}
+.memory-point[aria-expanded="false"]{background:#f5f8f4;border-style:dashed}
+.memory-help{font-size:13px;color:var(--muted);margin:8px 0!important}
+.memory-original,.memory-hints{border-top:1px solid #d5dfd2;margin:9px 0 0;padding:5px 0}
+.memory-original summary,.memory-hints summary{cursor:pointer;color:var(--green);font-weight:750;min-height:44px;display:list-item;padding:10px 2px;line-height:1.5}
+.memory-hints{background:#f2f6ee;border:1px solid var(--line);border-radius:12px;padding:0 12px;margin:0 0 12px;font-size:16px}
+.memory-hints ol{padding-left:1.5em;display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:4px 15px;margin:0 0 12px}
+.memory-original li{font-size:15px}
+@media(max-width:420px){
+  .memory-point{grid-template-columns:1fr;gap:1px;padding:9px 11px}
+  .memory-summary strong{font-size:18px}
+  .memory-cue{font-size:14px}
+  .memory-text{font-size:16px}
+}
+
 </style>
 </head>
 <body><div class="shell"><aside class="rail"><div class="brand"><div class="emblem" aria-hidden="true">🪲</div><div><strong>虫研所</strong><small>普通昆虫学</small></div></div>
